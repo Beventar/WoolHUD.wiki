@@ -23,7 +23,6 @@
 <img alt="Spy Disguise Status Panel" src="https://github.com/user-attachments/assets/b20a4fae-48de-418a-8a44-358352b3940b" />
 <img alt="Scoreboard" src="https://github.com/user-attachments/assets/73a0e714-51eb-4175-a393-ad96e7dc9d41" />
 <img alt="Minmode Scoreboard" src="https://github.com/user-attachments/assets/4ab37314-33d4-4335-80fa-fb76412a30a2" />
-<img alt="MVM Scoreboard" src="https://github.com/user-attachments/assets/e32d140b-2da8-4345-b988-9220a0388263" />
 <img alt="Freezecam" src="https://github.com/user-attachments/assets/a587462f-f76e-4ac9-9f9e-b7a79ab1651f" />
 <img alt="Medic Uber" src="https://github.com/user-attachments/assets/3e20c1c8-2035-4578-8476-bc5a7b0f9ae1" />
 <img alt="Medic Full Uber" src="https://github.com/user-attachments/assets/0643d030-f224-4a5b-86cd-8fd475d4e9b5" />
@@ -33,6 +32,7 @@
 <img alt="Mannpower" src="https://github.com/user-attachments/assets/14053c8d-9178-4fbf-8a49-8ada5ecf1eed" />
 <img alt="MVM" src="https://github.com/user-attachments/assets/a4d33f91-42d7-44e4-ac6d-fc42c1db20c7" />
 <img alt="MVM Upgrade Panel" src="https://github.com/user-attachments/assets/f9ff20db-5744-4610-8570-8ec022040e6a" />
+<img alt="MVM Scoreboard" src="https://github.com/user-attachments/assets/e32d140b-2da8-4345-b988-9220a0388263" />
 <img alt="Passtime" src="https://github.com/user-attachments/assets/aa47daa9-87c0-41e9-94f1-65e5499bcc6c" />
 <img alt="Player Destruction" src="https://github.com/user-attachments/assets/5ceed5cb-4131-492e-8f18-fc5874abaa17" />
 <img alt="Robot Destruction" src="https://github.com/user-attachments/assets/62839c78-0166-4f56-9c52-856809315da0" />
