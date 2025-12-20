@@ -1,6 +1,6 @@
 ### In the screenshots I'm using the recommended settings from the <a href="WoolHUD/readme.md">readme</a>
 
-<img width="1920" height="1080" alt="Main Menu" src="https://github.com/user-attachments/assets/dd4d2ff5-3135-4ddd-8c4e-6cc54587fe4d" />
+<img alt="Main Menu" src="https://github.com/user-attachments/assets/dd4d2ff5-3135-4ddd-8c4e-6cc54587fe4d" />
 <img width="1920" height="1080" alt="Server Browser" src="https://github.com/user-attachments/assets/13a61b60-7a74-41d0-ad38-1cf6e1fc74d2" />
 <img width="1920" height="1080" alt="Inventory Screen" src="https://github.com/user-attachments/assets/57d79797-cf46-477b-872d-13a835dbe0ca" />
 <img width="1920" height="1080" alt="Stats Screen" src="https://github.com/user-attachments/assets/f0394850-6dbb-4827-a166-dfa17339ab6b" />
