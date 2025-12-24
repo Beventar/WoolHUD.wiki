@@ -1,4 +1,4 @@
-### In the screenshots I'm using the recommended settings from the <a href="https://github.com/Beventar/WoolHUD/blob/main/README.md">readme</a>
+### In the screenshots I'm using the recommended settings from the <a href="https://github.com/Beventar/WoolHUD#recommended-customizations">readme</a>
 
 <img alt="Main Menu" src="https://github.com/user-attachments/assets/dd4d2ff5-3135-4ddd-8c4e-6cc54587fe4d" />
 <img alt="Server Browser" src="https://github.com/user-attachments/assets/13a61b60-7a74-41d0-ad38-1cf6e1fc74d2" />
