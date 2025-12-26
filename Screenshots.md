@@ -9,8 +9,8 @@
 <img alt="Class Loadout" src="https://github.com/user-attachments/assets/5cb5161e-7251-43af-8e09-425ff994d2c6" />
 <img alt="Loading Screen" src="https://github.com/user-attachments/assets/713fcd83-7ab6-48c1-93b5-68ef58815d98" />
 <img alt="Loading Screen 2" src="https://github.com/user-attachments/assets/167cdd8a-eb63-4723-a005-5e6bdfb925dd" />
-<img width="2560" height="1440" alt="Loading Screen with Stats" src="https://github.com/user-attachments/assets/70feeec9-1f72-4f62-adf7-63eeb78eb77e" />
-<img width="2560" height="1440" alt="Loading Screen with Map Info & Stats" src="https://github.com/user-attachments/assets/01304eef-5c74-4419-9a0a-9d0b0b8b142a" />
+<img alt="Loading Screen with Stats" src="https://github.com/user-attachments/assets/70feeec9-1f72-4f62-adf7-63eeb78eb77e" />
+<img alt="Loading Screen with Map Info & Stats" src="https://github.com/user-attachments/assets/01304eef-5c74-4419-9a0a-9d0b0b8b142a" />
 <img alt="Team Selection" src="https://github.com/user-attachments/assets/8c958d35-bb09-4a6b-b006-c02330c2354e" />
 <img alt="Class Selection" src="https://github.com/user-attachments/assets/a596b030-c7b0-49e8-9bf7-b24ae1f49a66" />
 <img alt="Full Health & Ammo" src="https://github.com/user-attachments/assets/5ed6aa6f-19c7-4bf0-a8c3-25be8aed6225" />
@@ -34,6 +34,6 @@
 <img alt="MVM Upgrade Panel" src="https://github.com/user-attachments/assets/f9ff20db-5744-4610-8570-8ec022040e6a" />
 <img alt="MVM Scoreboard" src="https://github.com/user-attachments/assets/e32d140b-2da8-4345-b988-9220a0388263" />
 <img alt="Passtime" src="https://github.com/user-attachments/assets/aa47daa9-87c0-41e9-94f1-65e5499bcc6c" />
-<img width="2560" height="1440" alt="Player Destruction" src="https://github.com/user-attachments/assets/fda4c897-0089-4edd-b0f2-7fad121a5329" />
-<img width="2560" height="1440" alt="Robot Destruction" src="https://github.com/user-attachments/assets/f86fa5ed-e4dc-4275-b48c-f541fc728499" />
+<img alt="Player Destruction" src="https://github.com/user-attachments/assets/fda4c897-0089-4edd-b0f2-7fad121a5329" />
+<img alt="Robot Destruction" src="https://github.com/user-attachments/assets/f86fa5ed-e4dc-4275-b48c-f541fc728499" />
 <img alt="Payload Race" src="https://github.com/user-attachments/assets/7c6f5fab-ed11-4472-a254-be6037245c62" />
