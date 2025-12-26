@@ -3,9 +3,9 @@
 <img alt="Main Menu" src="https://github.com/user-attachments/assets/dd4d2ff5-3135-4ddd-8c4e-6cc54587fe4d" />
 <img alt="Server Browser" src="https://github.com/user-attachments/assets/13a61b60-7a74-41d0-ad38-1cf6e1fc74d2" />
 <img alt="Inventory Screen" src="https://github.com/user-attachments/assets/57d79797-cf46-477b-872d-13a835dbe0ca" />
-<img width="2560" height="1440" alt="Stats" src="https://github.com/user-attachments/assets/a95391a9-ca79-43de-a3ad-9716c7b4619a" />
+<img alt="Stats" src="https://github.com/user-attachments/assets/a95391a9-ca79-43de-a3ad-9716c7b4619a" />
 <img alt="Backpack" src="https://github.com/user-attachments/assets/0256e5bc-37bd-491c-8dd6-c12c7ee460d0" />
-<img width="2560" height="1440" alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/c842ae8e-3010-44d1-8015-add0b002b461" />
+<img alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/c842ae8e-3010-44d1-8015-add0b002b461" />
 <img alt="Class Loadout" src="https://github.com/user-attachments/assets/5cb5161e-7251-43af-8e09-425ff994d2c6" />
 <img alt="Loading Screen" src="https://github.com/user-attachments/assets/713fcd83-7ab6-48c1-93b5-68ef58815d98" />
 <img alt="Loading Screen 2" src="https://github.com/user-attachments/assets/167cdd8a-eb63-4723-a005-5e6bdfb925dd" />
