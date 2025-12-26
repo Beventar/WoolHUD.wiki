@@ -3,14 +3,14 @@
 <img alt="Main Menu" src="https://github.com/user-attachments/assets/dd4d2ff5-3135-4ddd-8c4e-6cc54587fe4d" />
 <img alt="Server Browser" src="https://github.com/user-attachments/assets/13a61b60-7a74-41d0-ad38-1cf6e1fc74d2" />
 <img alt="Inventory Screen" src="https://github.com/user-attachments/assets/57d79797-cf46-477b-872d-13a835dbe0ca" />
-<img alt="Stats Screen" src="https://github.com/user-attachments/assets/f0394850-6dbb-4827-a166-dfa17339ab6b" />
+<img width="2560" height="1440" alt="Stats" src="https://github.com/user-attachments/assets/a95391a9-ca79-43de-a3ad-9716c7b4619a" />
 <img alt="Backpack" src="https://github.com/user-attachments/assets/0256e5bc-37bd-491c-8dd6-c12c7ee460d0" />
-<img alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/4f7e63a8-cf1f-4e7a-af74-89bee89a03f7" />
+<img width="2560" height="1440" alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/c842ae8e-3010-44d1-8015-add0b002b461" />
 <img alt="Class Loadout" src="https://github.com/user-attachments/assets/5cb5161e-7251-43af-8e09-425ff994d2c6" />
 <img alt="Loading Screen" src="https://github.com/user-attachments/assets/713fcd83-7ab6-48c1-93b5-68ef58815d98" />
 <img alt="Loading Screen 2" src="https://github.com/user-attachments/assets/167cdd8a-eb63-4723-a005-5e6bdfb925dd" />
-<img alt="Map Info" src="https://github.com/user-attachments/assets/4a14a51e-534d-49ef-9276-63b1cca4a067" />
-<img alt="Map Info" src="https://github.com/user-attachments/assets/7d0bf7f7-8a3d-465f-ba98-ef3443598d0e" />
+<img width="2560" height="1440" alt="Loading Screen with Stats" src="https://github.com/user-attachments/assets/70feeec9-1f72-4f62-adf7-63eeb78eb77e" />
+<img width="2560" height="1440" alt="Loading Screen with Map Info & Stats" src="https://github.com/user-attachments/assets/01304eef-5c74-4419-9a0a-9d0b0b8b142a" />
 <img alt="Team Selection" src="https://github.com/user-attachments/assets/8c958d35-bb09-4a6b-b006-c02330c2354e" />
 <img alt="Class Selection" src="https://github.com/user-attachments/assets/a596b030-c7b0-49e8-9bf7-b24ae1f49a66" />
 <img alt="Full Health & Ammo" src="https://github.com/user-attachments/assets/5ed6aa6f-19c7-4bf0-a8c3-25be8aed6225" />
@@ -34,6 +34,6 @@
 <img alt="MVM Upgrade Panel" src="https://github.com/user-attachments/assets/f9ff20db-5744-4610-8570-8ec022040e6a" />
 <img alt="MVM Scoreboard" src="https://github.com/user-attachments/assets/e32d140b-2da8-4345-b988-9220a0388263" />
 <img alt="Passtime" src="https://github.com/user-attachments/assets/aa47daa9-87c0-41e9-94f1-65e5499bcc6c" />
-<img alt="Player Destruction" src="https://github.com/user-attachments/assets/5ceed5cb-4131-492e-8f18-fc5874abaa17" />
-<img alt="Robot Destruction" src="https://github.com/user-attachments/assets/62839c78-0166-4f56-9c52-856809315da0" />
+<img width="2560" height="1440" alt="Player Destruction" src="https://github.com/user-attachments/assets/fda4c897-0089-4edd-b0f2-7fad121a5329" />
+<img width="2560" height="1440" alt="Robot Destruction" src="https://github.com/user-attachments/assets/f86fa5ed-e4dc-4275-b48c-f541fc728499" />
 <img alt="Payload Race" src="https://github.com/user-attachments/assets/7c6f5fab-ed11-4472-a254-be6037245c62" />
