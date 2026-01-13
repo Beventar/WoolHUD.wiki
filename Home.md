@@ -1,5 +1,1 @@
-Welcome to the WoolHUD wiki!
-
-<h2>
-<a href="https://github.com/Beventar/WoolHUD/wiki/Screenshots">Screenshots</a>
-</h2>
+Welcome to the WoolHUD wiki! Please check the sidebar to the right for information about the HUD.
