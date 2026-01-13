@@ -9,7 +9,7 @@
 Both folders have an `#enabled` folder inside. Drag and drop any customization and alternative you want enabled to this folder.
 
 > [!NOTE]
-> Some customizations/alternatives may require copying the `materials` folder to the main HUD folder to work properly. Customizations that require this have a text file indicating it.
+> Some customizations/alternatives may require copying the `materials` folder to the main HUD folder to work properly. Customizations that require this have a text file inside indicating it.
 
 <details>
 <summary>Where copying the materials folder is mandatory</summary>
