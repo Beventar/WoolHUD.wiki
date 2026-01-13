@@ -11,6 +11,17 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > [!NOTE]
 > Some customizations/alternatives may require copying the `materials` folder to the main HUD folder to work properly. Customizations that require this have a text file indicating it.
 
+<details>
+<summary>Where copying the materials folder is mandatory</summary>
+
+These customizations and alternatives won't work well without copying the `materials` folder into the main HUD directory.
+
+**#customizations**
+
+- cleaner buildings panels
+- more themed elements
+</details>
+
 # Example
 1. Navigate to [`WoolHUD/#alternatives`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives)
 
