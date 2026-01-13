@@ -4,8 +4,16 @@
 
 `#customizations` contain various customizations that Woolen doesn't use, but may be helpful.
 
-# How to activate
+# How to enable
 
 Both folders have an `#enabled` folder inside. Drag and drop any customization and alternative you want enabled to this folder.
 
-Note: Some customizations/alternatives may require copying the `materials` folder to the main HUD folder to work properly. Customizations that require this have a text file indicating it.
+> [!NOTE]
+> Some customizations/alternatives may require copying the `materials` folder to the main HUD folder to work properly. Customizations that require this have a text file indicating it.
+
+# Example
+1. Navigate to [`WoolHUD/#alternatives`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives)
+
+2. Move the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/control%20point) folder into the `#enabled` folder.
+
+3. Open the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/control%20point) folder and copy `materials`. Paste it in the main HUD directory (tf/custom/woolhud).
