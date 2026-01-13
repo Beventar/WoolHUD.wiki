@@ -16,4 +16,4 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 
 2. Move the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/control%20point) folder into the [`#enabled`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/%23enabled) folder.
 
-3. Open the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/control%20point) folder and copy `materials`. Paste it in the main HUD directory (tf/custom/woolhud).
+3. Open the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/%23alternatives/control%20point) folder and copy `materials`. Paste it in the main HUD directory `(tf/custom/woolhud)`.
