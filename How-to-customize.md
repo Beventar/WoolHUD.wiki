@@ -18,6 +18,7 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > **#customizations**
 >
 > - cleaner buildings panels
+> - buildings panel v2
 > - more themed elements
 > </details>
 
