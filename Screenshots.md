@@ -1,14 +1,14 @@
 ### In the screenshots I'm using the recommended settings from the <a href="https://github.com/Beventar/WoolHUD#recommended-customizations">readme</a>
 
-<img alt="Main Menu" src="https://github.com/user-attachments/assets/56f8b41c-cd5e-4f1c-a374-29334e7be236" />
-<img alt="Server Browser" src="https://github.com/user-attachments/assets/fc0bd6c0-7dff-4cc5-823d-4374e65afb2e" />
+<img alt="Main Menu" src="https://github.com/user-attachments/assets/93da1cf3-f97a-4ce6-8b4b-96b8de97f09a" />
+<img alt="Server Browser" src="https://github.com/user-attachments/assets/9239235b-5b72-46ea-b5c6-d6f595a9c460" />
 <img alt="Inventory" src="https://github.com/user-attachments/assets/90fe89e1-72e7-4ddc-b637-3f2afc58c9a0" />
 <img alt="Stats Screen" src="https://github.com/user-attachments/assets/321dcb29-b485-4519-88aa-a4790cbcde02" />
 <img alt="Backpack" src="https://github.com/user-attachments/assets/f7e67697-c819-47ee-b2dd-8842bb65e3a9" />
 <img alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/8c9a53c4-7c87-47c2-8d0a-c2373aba6245" />
 <img alt="Engineer loadout" src="https://github.com/user-attachments/assets/074b96ce-c057-4703-9508-63086122af81" />
-<img alt="Loading Screen with Stats" src="https://github.com/user-attachments/assets/70feeec9-1f72-4f62-adf7-63eeb78eb77e" />
-<img alt="Loading Screen with Map Info & Stats" src="https://github.com/user-attachments/assets/01304eef-5c74-4419-9a0a-9d0b0b8b142a" />
+![Map Loading Screen](https://github.com/user-attachments/assets/3631cf20-a103-4d7b-98e4-4e6188704079)
+![Map Loading Screen 2](https://github.com/user-attachments/assets/3e661c86-c6a8-45c3-930d-cb68fdfcfd9f)
 <img alt="Team Selection" src="https://github.com/user-attachments/assets/8c958d35-bb09-4a6b-b006-c02330c2354e" />
 <img alt="Class Selection" src="https://github.com/user-attachments/assets/a596b030-c7b0-49e8-9bf7-b24ae1f49a66" />
 <img alt="Full Health & Ammo" src="https://github.com/user-attachments/assets/5ed6aa6f-19c7-4bf0-a8c3-25be8aed6225" />
