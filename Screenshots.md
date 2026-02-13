@@ -7,8 +7,8 @@
 <img alt="Backpack" src="https://github.com/user-attachments/assets/f7e67697-c819-47ee-b2dd-8842bb65e3a9" />
 <img alt="Backpack Item Hover" src="https://github.com/user-attachments/assets/8c9a53c4-7c87-47c2-8d0a-c2373aba6245" />
 <img alt="Engineer loadout" src="https://github.com/user-attachments/assets/074b96ce-c057-4703-9508-63086122af81" />
-![Map Loading Screen](https://github.com/user-attachments/assets/3631cf20-a103-4d7b-98e4-4e6188704079)
-![Map Loading Screen 2](https://github.com/user-attachments/assets/3e661c86-c6a8-45c3-930d-cb68fdfcfd9f)
+<img alt="Map Loading Screen" src="https://github.com/user-attachments/assets/3631cf20-a103-4d7b-98e4-4e6188704079" />
+<img alt="Map Loading Screen 2" src="https://github.com/user-attachments/assets/3e661c86-c6a8-45c3-930d-cb68fdfcfd9f" />
 <img alt="Team Selection" src="https://github.com/user-attachments/assets/8c958d35-bb09-4a6b-b006-c02330c2354e" />
 <img alt="Class Selection" src="https://github.com/user-attachments/assets/a596b030-c7b0-49e8-9bf7-b24ae1f49a66" />
 <img alt="Full Health & Ammo" src="https://github.com/user-attachments/assets/5ed6aa6f-19c7-4bf0-a8c3-25be8aed6225" />
