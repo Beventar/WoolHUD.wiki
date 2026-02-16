@@ -6,4 +6,4 @@
 
 # Special Thanks
 - **HUD Help:** [HUDS.TF Discord](https://discord.com/invite/Hz3Q4Z8)
-- **Woolen:** For creating his HUD and giving me permission to publish this
+- **Woolen:** Creating his HUD, Permission to publish
