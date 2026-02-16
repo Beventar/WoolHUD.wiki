@@ -4,5 +4,12 @@
 
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
 - [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
-- [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 - [Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)
+
+# [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
+
+- [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
+- [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
+- [Main Menu Labels](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
+- [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
+- [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
