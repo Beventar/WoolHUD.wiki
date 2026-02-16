@@ -1,7 +1,6 @@
 # Credits
 - **Used Elements:** Whisker, CriticalFlaw, Antwan, Jakadak & n0kk, Griever
-- **Crosshairs:** Hypnotize
-- **Icons:** Hypnotize
+- **Crosshairs & Icons:** Hypnotize
 - **Tools:** Revan
 - **References:** JarateKing, Revan, Hypnotize
 
