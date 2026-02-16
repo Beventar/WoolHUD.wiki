@@ -5,5 +5,5 @@
 - **References:** JarateKing, Revan, Hypnotize
 
 # Special Thanks
-- **HUD Help:** [HUDS.TF Discord](http://discord.huds.tf/)
+- **HUD Help:** [HUDS.TF Discord](https://discord.com/invite/Hz3Q4Z8)
 - **Woolen:** For creating his HUD and giving me permission to publish this
