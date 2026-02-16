@@ -4,7 +4,7 @@
 
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
 - [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
-- [Installation](https://github.com/Beventar/WoolHUD/wiki/Installation)
+- [Installation](https://github.com/Hypnootize/TF2-HUD-GitHub-Resources/blob/main/installation/windows_install.md)
 - [Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)
 
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
