@@ -10,6 +10,7 @@
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 
 - [Streamer Mode](https://github.com/Beventar/WoolHUD/wiki/Streamer-mode)
+- [Crosshairs](https://github.com/Beventar/WoolHUD/wiki/Crosshairs)
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
 - [Main Menu Labels](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
