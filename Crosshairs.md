@@ -1,1 +1,1 @@
-All relevant information about custom crosshairs can be found in [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res)
+All relevant information about custom crosshairs can be found in [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res).
