@@ -9,6 +9,7 @@
 
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 
+- [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
 - [Streamer Mode](https://github.com/Beventar/WoolHUD/wiki/Streamer-mode)
 - [Crosshairs](https://github.com/Beventar/WoolHUD/wiki/Crosshairs)
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
