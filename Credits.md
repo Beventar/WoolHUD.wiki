@@ -1,4 +1,3 @@
-# Credits
 - **Used Elements:** Whisker, CriticalFlaw & raysfire, Antwan, Jakadak & n0kk, Griever
 - **Crosshairs & Icons:** Hypnotize
 - **Tools:** Revan's VDF Plugin
