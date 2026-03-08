@@ -17,9 +17,9 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 >
 > **#customizations**
 >
+> - more themed elements
 > - cleaner buildings panels
 > - buildings panel v2
-> - more themed elements
 > </details>
 
 # Example
