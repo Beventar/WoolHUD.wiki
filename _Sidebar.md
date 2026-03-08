@@ -19,7 +19,6 @@
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
 - ⭐ _Normal names_ [Main Menu Labels](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
-- [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 - ⭐ [Cleaner Buildings Panels](https://github.com/Beventar/WoolHUD/wiki/Cleaner-Buildings-Panels)
 - ⭐ [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)
