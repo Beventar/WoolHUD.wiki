@@ -2,8 +2,6 @@
 
 This customization cleans up the engineer buildings panels: no backgrounds, yellow icons, adjusted colors etc.
 
-# Screenshots
-
 <img alt="image" src="https://github.com/user-attachments/assets/550f75b9-aebc-4e9e-943a-2a0cec126a9f" />
 <img alt="image" src="https://github.com/user-attachments/assets/089d1653-6f12-49fa-97a5-4c50e1c3b220" />
 
