@@ -3,4 +3,4 @@
 - **Tools:** Revan's VDF Plugin
 - **References:** JarateKing, Revan, Hypnotize
 - **HUD Help:** [HUDS.TF Discord](https://discord.com/invite/Hz3Q4Z8)
-- **Woolen:** Creating his HUD, Permission to publish
+- **[Woolen](https://youtube.com/@awoolensleevelet):** Creating his HUD, Giving permission to publish
