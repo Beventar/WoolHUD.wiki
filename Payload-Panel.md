@@ -1,3 +1,5 @@
+_Note: The file name for this customization is `objectivestatusescort.res`._
+
 Before:
 
 <img width="764" height="136" alt="Before" src="https://github.com/user-attachments/assets/7a26a5b0-fa0d-4fc6-9ed2-2004e274fe84" />
