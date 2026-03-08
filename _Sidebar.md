@@ -6,12 +6,12 @@
 
 - [Home](https://github.com/Beventar/WoolHUD/wiki)
 - [Installation](https://github.com/Hypnootize/TF2-HUD-GitHub-Resources/blob/main/installation/windows_install.md)
+- [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
 - [Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)
 
 # Links
 
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
-- [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
 - [TF2 HUDS](https://tf2huds.dev/hud/WoolHUD)
 - [comfig huds](https://comfig.app/huds/page/woolhud)
 - [GameBanana](https://gamebanana.com/mods/653806)
