@@ -12,9 +12,9 @@
 # Links
 
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
-- [TF2 HUDS](https://tf2huds.dev/hud/WoolHUD)
-- [comfig huds](https://comfig.app/huds/page/woolhud)
-- [GameBanana](https://gamebanana.com/mods/653806)
+- 🔗 [TF2 HUDS](https://tf2huds.dev/hud/WoolHUD)
+- 🔗 [comfig huds](https://comfig.app/huds/page/woolhud)
+- 🔗 [GameBanana](https://gamebanana.com/mods/653806)
 
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 
