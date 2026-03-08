@@ -2,11 +2,17 @@
 
 - ⭐ _Recommended customizations_
 
+# Information
+
+- [Installation](https://github.com/Hypnootize/TF2-HUD-GitHub-Resources/blob/main/installation/windows_install.md)
+
 # Links
 
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
-- [Installation](https://github.com/Hypnootize/TF2-HUD-GitHub-Resources/blob/main/installation/windows_install.md)
 - [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
+- [TF2 HUDS](https://tf2huds.dev/hud/WoolHUD)
+- [comfig huds](https://comfig.app/huds/page/woolhud)
+- [GameBanana](https://gamebanana.com/mods/653806)
 - [Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)
 
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
