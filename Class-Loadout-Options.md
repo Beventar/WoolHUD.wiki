@@ -2,6 +2,11 @@
 
 This customization adds additional options to the class loadout panel, including: rotating, adjusting lighting, red/blu buttons.
 
+- Zoom: MOUSE2
+- Move: Shift
+- Rotate: Alt
+- Lighting: Ctrl
+
 # Screenshots
 
 Default:
