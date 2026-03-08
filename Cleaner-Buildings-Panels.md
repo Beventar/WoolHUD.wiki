@@ -11,6 +11,4 @@ This customization cleans up the engineer buildings panels: no backgrounds, yell
 
 This customization changes the minimal building warning with a bigger one on the left side.
 
-# Screenshots
-
 <img alt="image" src="https://github.com/user-attachments/assets/322458b3-5fdd-403b-9fa9-87b304279b72" />
