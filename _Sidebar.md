@@ -17,19 +17,23 @@
 
 # [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 
-- ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
 - [Streamer Mode](https://github.com/Beventar/WoolHUD/wiki/Streamer-mode)
 - [Crosshairs](https://github.com/Beventar/WoolHUD/wiki/Crosshairs)
+
+### #alternatives
+- ⭐ [Main Menu](https://github.com/Beventar/WoolHUD/wiki/Main-Menu)
+- ⭐ [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)
+- ⭐ [Main Menu Labels](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
+- ⭐ [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
+- ⭐ [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
-- ⭐ [Main Menu Labels](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
+
+### #customizations
+- ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
 - ⭐ [Cleaner Buildings Panels](https://github.com/Beventar/WoolHUD/wiki/Cleaner-Buildings-Panels)
-- ⭐ [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)
 - ⭐ [Class Loadout Options](https://github.com/Beventar/WoolHUD/wiki/Class-Loadout-Options)
-- ⭐ [Centered MVM Money](https://github.com/Beventar/WoolHUD/wiki/Centered-MVM-Money)
-- ⭐ [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)
-- ⭐ [Main Menu](https://github.com/Beventar/WoolHUD/wiki/Main-Menu)
 - ⭐ [Metal Xhair](https://github.com/Beventar/WoolHUD/wiki/Metal-Xhair)
-- ⭐ [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
+- ⭐ [Centered MVM Money](https://github.com/Beventar/WoolHUD/wiki/Centered-MVM-Money)
 - ⭐ [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Race-Panel)
