@@ -1,6 +1,6 @@
 ![WoolHUD-banner](https://github.com/user-attachments/assets/1636c45a-1796-4868-b182-3a78ecbdf8f1)
 
-- _⭐ Recommended customizations_
+- ⭐ _Recommended customizations_
 
 # Links
 
