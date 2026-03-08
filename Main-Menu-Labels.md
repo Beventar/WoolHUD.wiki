@@ -1,7 +1,7 @@
 <table>
 <tr>
     <th>Default</th>
-    <th>#menu-normal-names-gamemenu.res</th>
+    <th>⭐ #menu-normal-names-gamemenu.res</th>
     <th>#menu-names-v2-gamemenu.res</th>
 </tr>
 <tr>
