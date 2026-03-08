@@ -1,6 +1,6 @@
 # Description
 
-This customization recreates the style of game timers from the older version of the HUD along with modern gamemodes & elements.
+This customization recreates the style of game timers from the older version of the HUD adding modern gamemodes & elements.
 
 # Screenshots
 
