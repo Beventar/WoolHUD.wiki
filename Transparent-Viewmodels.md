@@ -6,7 +6,7 @@ _Picture credit: budhud wiki_
 
 If you're using [mastercomfig](https://comfig.app/app), you can download the Transparent Viewmodels add-on and place it into your `tf/custom` directory.
 
-If you're NOT using mastercomfig, add the following cvars to your autoexec.cfg.
+If you're NOT using mastercomfig, add the following cvars to your `autoexec.cfg`.
 
 ```
 mat_motion_blur_enabled 1
