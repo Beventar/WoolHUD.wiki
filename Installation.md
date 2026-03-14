@@ -1,12 +1,12 @@
 1. Download the HUD.
     * On GitHub, this is done by selecting `Code` -> `Download ZIP`.
     * Alternatively, here's a link: [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip).
-2. Find your TF2 install location.
+2. Open the downloaded ZIP and copy the `WoolHUD` folder.
+3. Find your TF2 install location.
     * The fastest way is to open Steam -> Select `Games` -> `View Games Library` -> right click `Team Fortress 2` -> Under `Manage` -> Click `Browse Local Files`.
-3. Navigate to `../tf/custom`.
+4. Navigate to `../tf/custom`.
     * If you don't have a `custom` folder, then create one.
-4. Extract the zipped file into your `../tf/custom` folder.
-    * You can use Windows' built-in extraction (right click > `Extract All...`) or a program like 7-Zip.
+5. Paste the folder.
     * Ensure you don't have 2 folders within each other (see below).
 
 > To see if your folder is placed correctly, we'll use the `info.vdf` file as an example.
