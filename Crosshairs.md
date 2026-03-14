@@ -1,8 +1,24 @@
-All relevant information about custom crosshairs can be found in [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res).
+# Crosshair
+
+1. Open [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res).
+
+To enable the custom crosshair change the `visible` value from `0` to `1`.
+
+To change the type of crosshair change the `labelText` value to the corresponding letter that represents a crosshair (see below).
+
+To change the color change the `fgcolor` value. The 4 values correspond to the red, green, blue colors and the transparency.
+
+To change the size change the `Size:` value. The size can only be a number between 10 and 30.
+
+To enable the outline change `Outline:OFF` to `Outline:ON`.
 
 ![Crosshairs](https://raw.githubusercontent.com/Beventar/WoolHUD/fd024ecc07c305082ad74c165db1dbdc773b32c2/resource/crosshairs/TF2Crosshairs.png)
 
 _Note: If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in the console._
+
+### Crosshair Alignment Issues
+
+If your crosshair isn't aligned properly change the `xpos` and `ypos` values.
 
 # Hitmarker
 
