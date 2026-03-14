@@ -5,3 +5,7 @@ This customization replaces all the default TF2 style screens and elements with 
 It also disables some unnecessary things like gamemode explanations, killcam screenshot prompt etc.
 
 [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
+
+> [!NOTE]
+>
+> In order to work properly you need to manually copy the `materials` folder into the main HUD directory `(tf/custom/WoolHUD)`.
