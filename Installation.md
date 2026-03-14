@@ -19,5 +19,4 @@
 > `../tf/custom/WoolHUD/WoolHUD (or ANY other folder)/info.vdf`
 
 ![Visual Demonstration](https://user-images.githubusercontent.com/56094487/213289986-e2e44a0a-78a8-442d-93d0-1bf1690b7ea0.gif)
-
 _Video credit: Xhud wiki_
