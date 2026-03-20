@@ -2,8 +2,7 @@
 
 This customization cleans up the engineer buildings panels: no backgrounds, yellow icons, adjusted colors etc.
 
-<img alt="image" src="https://github.com/user-attachments/assets/550f75b9-aebc-4e9e-943a-2a0cec126a9f" />
-<img alt="image" src="https://github.com/user-attachments/assets/089d1653-6f12-49fa-97a5-4c50e1c3b220" />
+<img width="316" height="451" alt="image" src="https://github.com/user-attachments/assets/98fd7f84-cd0b-464f-b1e8-c1e17dfeaf29" />
 
 > [!NOTE]
 >
@@ -13,4 +12,4 @@ This customization cleans up the engineer buildings panels: no backgrounds, yell
 
 This customization changes the minimal building warning with a bigger one on the left side.
 
-<img alt="image" src="https://github.com/user-attachments/assets/322458b3-5fdd-403b-9fa9-87b304279b72" />
+<img width="363" height="451" alt="image" src="https://github.com/user-attachments/assets/12a377c9-8941-4029-905e-4712f55c2da1" />
