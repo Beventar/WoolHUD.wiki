@@ -1,7 +1,7 @@
 Before:
 
-<img width="1000" alt="before-labels" src="https://github.com/user-attachments/assets/24afba64-487e-4a14-a4bc-cd1a20de6d7f" />
+<img width="1268" alt="No Labels" src="https://github.com/user-attachments/assets/bb830e37-b9e2-46bd-af4f-22f2e11341aa" />
 
 After:
 
-<img width="1000" alt="after-labels" src="https://github.com/user-attachments/assets/b2454817-6f64-4d4b-baa0-35adbd68ab57" />
+<img width="1241" alt="With Labels" src="https://github.com/user-attachments/assets/f590340c-b01a-4238-a117-a05f101c59e3" />
