@@ -31,6 +31,7 @@
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 - [Transparent Viewmodels](https://github.com/Beventar/WoolHUD/wiki/Transparent-Viewmodels)
+- [SourceScheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
 
 ### #customizations
 - ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
