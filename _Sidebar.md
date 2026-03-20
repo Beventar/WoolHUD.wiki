@@ -32,6 +32,7 @@
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 - [Transparent Viewmodels](https://github.com/Beventar/WoolHUD/wiki/Transparent-Viewmodels)
 - [SourceScheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
+- [Critical Damage Numbers](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
 ### #customizations
 - ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
