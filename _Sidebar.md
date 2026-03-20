@@ -43,3 +43,4 @@
 - ⭐ [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Race-Panel)
 - [Ubercharge Meters](https://github.com/Beventar/WoolHUD/wiki/Ubercharge-Meters)
 - [Typical Colors](https://github.com/Beventar/WoolHUD/wiki/Typical-Colors)
+- [Horizontal Mode Selection](https://github.com/Beventar/WoolHUD/wiki/Horizontal-Mode-Selection)
