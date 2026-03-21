@@ -1,6 +1,6 @@
 _In the screenshots I'm using the recommended customizations._
 
-<img alt="Main Menu" src="https://github.com/user-attachments/assets/93da1cf3-f97a-4ce6-8b4b-96b8de97f09a" />
+<img alt="Main Menu" src="https://github.com/user-attachments/assets/6f367c6a-071d-41ba-aa18-c95d08ad504f" />
 <img alt="Server Browser" src="https://github.com/user-attachments/assets/9239235b-5b72-46ea-b5c6-d6f595a9c460" />
 <img alt="Inventory" src="https://github.com/user-attachments/assets/90fe89e1-72e7-4ddc-b637-3f2afc58c9a0" />
 <img alt="Stats Screen" src="https://github.com/user-attachments/assets/321dcb29-b485-4519-88aa-a4790cbcde02" />
