@@ -34,6 +34,7 @@
 - [SourceScheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
 - [Critical Damage Numbers](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
+- [Inspect Panel](https://github.com/Beventar/WoolHUD/wiki/Inspect-Panel)
 
 ### #customizations
 - ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
