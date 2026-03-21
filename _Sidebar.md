@@ -35,6 +35,7 @@
 - [Critical Damage Numbers](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
 - [Inspect Panel](https://github.com/Beventar/WoolHUD/wiki/Inspect-Panel)
+- [Lower Spectator TargetID](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
 
 ### #customizations
 - ⭐ [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
