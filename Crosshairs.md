@@ -4,7 +4,7 @@
 
 - To enable the custom crosshair change the `visible` value from `0` to `1`.
 
-- To change the type of crosshair change the `labelText` value to the corresponding letter that represents a crosshair (see below).
+- To change the type of crosshair change the `labelText` value to the corresponding character that represents a crosshair (see below).
 
 - To change the color change the `fgcolor` value. The 4 values correspond to the red, green, blue colors and the transparency.
 
