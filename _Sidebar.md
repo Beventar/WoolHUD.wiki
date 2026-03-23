@@ -1,23 +1,20 @@
-![WoolHUD-banner](https://github.com/user-attachments/assets/1636c45a-1796-4868-b182-3a78ecbdf8f1)
+![WoolHUD Banner](https://github.com/user-attachments/assets/1636c45a-1796-4868-b182-3a78ecbdf8f1)
 
 - ⭐ _Recommended customizations_
 
-# Information
-
+## Information
 - [Home](https://github.com/Beventar/WoolHUD/wiki)
 - [Installation](https://github.com/Beventar/WoolHUD/wiki/Installation)
 - [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
 - [Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)
 
-# Links
-
+## Links
 - [Download](https://github.com/Beventar/WoolHUD/archive/refs/heads/main.zip)
 - 🔗 [TF2 HUDS](https://tf2huds.dev/hud/WoolHUD)
 - 🔗 [comfig huds](https://comfig.app/huds/page/woolhud)
 - 🔗 [GameBanana](https://gamebanana.com/mods/653806)
 
-# [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
-
+## [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations)
 - [Streamer Mode](https://github.com/Beventar/WoolHUD/wiki/Streamer-mode)
 - [Crosshairs](https://github.com/Beventar/WoolHUD/wiki/Crosshairs)
 
