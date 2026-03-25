@@ -2,7 +2,7 @@
 
 _Picture credit: budhud wiki_
 
-# Troubleshooting
+## Troubleshooting
 
 If you're using [mastercomfig](https://comfig.app/app), you can download the Transparent Viewmodels add-on and place it into your `tf/custom` directory.
 
