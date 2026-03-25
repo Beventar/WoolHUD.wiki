@@ -28,6 +28,7 @@
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 - [Transparent Viewmodels](https://github.com/Beventar/WoolHUD/wiki/Transparent-Viewmodels)
+- [Backpack & Class Loadout Panels](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout)
 - [SourceScheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
 - [Critical Damage Numbers](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
