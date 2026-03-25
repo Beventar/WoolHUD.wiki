@@ -15,7 +15,7 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > <details>
 > <summary>Where copying the <code>materials</code> folder is mandatory</summary>
 >
-> **#customizations**
+> ### #customizations
 >
 > - more themed elements
 > - cleaner buildings panels
