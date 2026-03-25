@@ -1,4 +1,4 @@
-# Description
+## Description
 
 This customization cleans up the engineer buildings panels: no backgrounds, yellow icons, adjusted colors etc.
 
