@@ -1,4 +1,4 @@
-# Crosshair
+## Crosshair
 
 1. Open [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res).
 
@@ -20,7 +20,7 @@ _Note: If you have the default TF2 crosshair enabled, you'll also have to disabl
 
 If your crosshair isn't aligned properly change the `xpos` and `ypos` values.
 
-# Hitmarker
+## Hitmarker
 
 1. Open [`WoolHUD/resource/crosshairs/crosshair_animation.txt`](https://github.com/Beventar/WoolHUD/blob/main/resource/crosshairs/crosshair_animation.txt).
 2. Uncomment the lines inside `event DamagedPlayer`.
