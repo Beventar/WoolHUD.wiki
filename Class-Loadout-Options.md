@@ -1,4 +1,4 @@
-# Description
+## Description
 
 This customization adds additional options to the class loadout panel, including: rotating, adjusting lighting, red/blu buttons.
 
@@ -7,7 +7,7 @@ This customization adds additional options to the class loadout panel, including
 - Rotate: Alt
 - Lighting: Ctrl
 
-# Screenshots
+## Screenshots
 
 Default:
 <img alt="Default" src="https://github.com/user-attachments/assets/0b3fa465-1e53-4e65-aec6-91beb331c20f" />
