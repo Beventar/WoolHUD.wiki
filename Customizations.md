@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Inside `_customizations` there are 2 folders:
 
@@ -6,7 +6,7 @@ Inside `_customizations` there are 2 folders:
 
 - `#customizations` contain various customizations that Woolen doesn't use, but may be helpful.
 
-# How to enable
+## How to enable
 
 Both folders have an `#enabled` folder inside. Drag and drop any customization and alternative you want enabled to this folder.
 
@@ -22,7 +22,7 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > - buildings panel v2
 > </details>
 
-# Example
+## Example
 1. Navigate to [`WoolHUD/_customizations/#alternatives`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
 
 2. Move the [`control point`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives/control%20point) folder into the [`#enabled`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives/%23enabled) folder.
