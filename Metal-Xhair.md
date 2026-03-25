@@ -1,4 +1,4 @@
-# Description
+## Description
 
 This customization moves Engineer's metal counter under the crosshair.
 
