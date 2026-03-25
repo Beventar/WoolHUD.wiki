@@ -1,4 +1,4 @@
-# Description
+## Description
 
 This customization shrinks the control points a bit and with the optional custom materials makes them look a lot nicer.
 
