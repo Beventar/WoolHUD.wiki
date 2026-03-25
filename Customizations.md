@@ -1,5 +1,4 @@
 ## Overview
-
 Inside `_customizations` there are 2 folders:
 
 - `#alternatives` contain elements from older versions of Woolen's HUD, seen in his older videos.
@@ -7,7 +6,6 @@ Inside `_customizations` there are 2 folders:
 - `#customizations` contain various customizations that Woolen doesn't use, but may be helpful.
 
 ## How to enable
-
 Both folders have an `#enabled` folder inside. Drag and drop any customization and alternative you want enabled to this folder.
 
 > [!NOTE]
@@ -16,9 +14,8 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > <summary>Where copying the <code>materials</code> folder is mandatory</summary>
 >
 > ### #customizations
->
-> - more themed elements
-> - cleaner buildings panels
+> - [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
+> - [Cleaner Buildings Panels](https://github.com/Beventar/WoolHUD/wiki/Cleaner-Buildings-Panels)
 > - buildings panel v2
 > </details>
 
