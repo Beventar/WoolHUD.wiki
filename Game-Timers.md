@@ -1,8 +1,8 @@
-# Description
+## Description
 
 This customization recreates the style of game timers from the older version of the HUD, while adding modern gamemodes & elements.
 
-# Screenshots
+## Screenshots
 
 <img alt="Match Status" src="https://github.com/user-attachments/assets/07fd3653-01d4-477d-ac9b-1c8e542d4f4a" />
 
