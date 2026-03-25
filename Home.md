@@ -1,10 +1,10 @@
-# Welcome
+## Welcome
 
 Welcome to the WoolHUD wiki!
 
 Please check the sidebar to the right for information about the HUD.
 
-# About
+## About
 
 WoolHUD is a highly accurate and complete replica of Woolen's TF2 HUD - a minimal, gameplay-focused HUD, with added customizations.
 
