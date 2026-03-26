@@ -4,7 +4,7 @@ This customization replaces all the default TF2 style screens and elements with 
 
 Some of the screens include: gamemode sidepanel, backpack & class loadout panels, sourcescheme etc.
 
-It also disables some unnecessary things like gamemode explanations, killcam screenshot prompt etc.
+It also disables some unnecessary things like gamemode explanations, killcam screenshot prompt, explanations buttons etc.
 
 ### [Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)
 
