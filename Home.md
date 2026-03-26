@@ -17,4 +17,4 @@ The HUD includes optional customizations:
 - **`#alternatives`** - elements from older versions of Woolen's HUD
 - **`#customizations`** - improvements not present in the original HUD
 
-By default, the newest version of the HUD is used.
+By default, the newest version of the HUD is used (with some QOL #alternatives).
