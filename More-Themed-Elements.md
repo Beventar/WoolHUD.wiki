@@ -2,7 +2,7 @@
 
 This customization replaces all the default TF2 style screens and elements with a UI that is more inline with the style of WoolHUD.
 
-Some of the screens include: gamemode sidepanel, backpack & class loadout panels, sourcescheme etc.
+Some of the screens include: gamemode sidepanel, backpack & class loadout panels, sourcescheme (console, server browser, demoUI) etc.
 
 It also disables some unnecessary things like gamemode explanations, killcam screenshot prompt, explanations buttons etc.
 
