@@ -7,16 +7,20 @@
 4. Navigate to `../tf/custom`.
     * If you don't have a `custom` folder, then create one.
 5. Paste the folder.
-    * Ensure you don't have 2 folders within each other (see below).
-
-> To see if your folder is placed correctly, we'll use the `info.vdf` file as an example.
->
-> The path to the `info.vdf` file should be:
-> `../tf/custom/WoolHUD/info.vdf`
->
-> NOT
->
-> `../tf/custom/WoolHUD/WoolHUD (or ANY other folder)/info.vdf`
+    * Ensure your folder structure looks like the following:
+```
+tf
+└── custom
+    └── woolhud
+        ├── _basetf2hud
+        ├── _customizations
+        ├── _stream_
+        ├── materials
+        ├── resource
+        ├── scripts
+        ├── sound
+        └── info.vdf
+```
 
 > [!NOTE]
 > For the HUD to work on Linux you need to make the folder name lowercase `(woolhud)`.
