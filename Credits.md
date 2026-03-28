@@ -1,6 +1,6 @@
 - **Used Elements:** Whisker, CriticalFlaw & raysfire, Antwan, Jakadak & n0kk, Griever
 - **Crosshairs & Icons:** Hypnotize
-- **Tools:** Revan's VSCode VDF Plugin, Cueki's HUD Normalizer
+- **Tools:** Revan's VS Code VDF Plugin, Cueki's HUD Normalizer
 - **References:** JarateKing, Revan, Hypnotize
 - **HUD Help:** [HUDS.TF Discord](https://discord.com/invite/Hz3Q4Z8)
 - **[Woolen](https://youtube.com/@awoolensleevelet):** Creating his HUD, Giving permission to publish
