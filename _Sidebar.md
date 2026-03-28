@@ -46,3 +46,4 @@
 - **[Ubercharge Meters](https://github.com/Beventar/WoolHUD/wiki/Ubercharge-Meters)**
 - **[Typical Colors](https://github.com/Beventar/WoolHUD/wiki/Typical-Colors)**
 - **[Horizontal Mode Selection](https://github.com/Beventar/WoolHUD/wiki/Horizontal-Mode-Selection)**
+- **[MVM Canteen Icon](https://github.com/Beventar/WoolHUD/wiki/Canteen-Icon)**
