@@ -34,6 +34,7 @@
 - **[CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)**
 - **[Inspect Panel](https://github.com/Beventar/WoolHUD/wiki/Inspect-Panel)**
 - **[Lower Spectator TargetID](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)**
+- **[Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)**
 
 ### #customizations
 - ⭐ **[More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)**
