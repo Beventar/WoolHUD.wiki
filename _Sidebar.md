@@ -35,6 +35,7 @@
 - **[Inspect Panel](https://github.com/Beventar/WoolHUD/wiki/Inspect-Panel)**
 - **[Lower Spectator TargetID](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)**
 - **[Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)**
+- **[Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)**
 
 ### #customizations
 - ⭐ **[More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)**
