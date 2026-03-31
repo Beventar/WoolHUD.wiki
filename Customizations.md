@@ -18,6 +18,12 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > - [Cleaner Buildings Panels](https://github.com/Beventar/WoolHUD/wiki/Cleaner-Buildings-Panels)
 > - buildings panel v2
 > </details>
+> <details>
+> <summary>Where copying the <code>materials</code> folder is optional</summary>
+>
+> ### #alternatives
+> - [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)
+> </details>
 
 ## Example
 1. Navigate to [`WoolHUD/_customizations/#alternatives`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
