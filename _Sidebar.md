@@ -7,6 +7,7 @@
 - **[Installation](https://github.com/Beventar/WoolHUD/wiki/Installation)**
 - **[Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots)**
 - **[Replica vs Original](https://github.com/Beventar/WoolHUD/wiki/Replica-vs-Original)**
+- **[HUD Versions](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions)**
 - **[Credits](https://github.com/Beventar/WoolHUD/wiki/Credits)**
 
 ## Links
