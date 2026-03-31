@@ -36,7 +36,7 @@ _Note: This is not an exhaustive list._
 
 ### Missing
 - `no you cant have my hud` text from some versions
-- Matchmaking sidepanel map checkboxes
+- Matchmaking sidepanel missing map checkboxes
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
