@@ -22,13 +22,13 @@ _Note: This may not be an exhaustive list._
 
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
 
-### Positioning & Layout Differences
+#### Positioning & Layout Differences
 - Health slightly lower in the alternative disguise status panel (in some versions)
 - Minor position differences in the alternative payload panel
 - Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space) (in replica)
 - Properly aligned UberCharge underline (consistent with ammo underline) (in replica)
 
-### Visual/Style Differences
+#### Visual/Style Differences
 - Bulkier chat
 - Transparency of red team name in the scoreboard
 - Darker Engineer building (not built) background
