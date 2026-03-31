@@ -35,8 +35,8 @@ _Note: This is not an exhaustive list._
 - MVM enemy icons (extra info like giant/crit status, slight position changes)
 
 ### Missing
-- No `no you cant have my hud` text from some versions
-- Missing map checkboxes
+- `no you cant have my hud` text from some versions
+- Matchmaking sidepanel map checkboxes
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
