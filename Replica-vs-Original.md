@@ -1,6 +1,8 @@
-This replica and Woolen's original unreleased HUD differ in some aspects. Most differences come from updates, missing assets, or things that were never publicly shown.
+This replica and Woolen's original unreleased HUD differ in some aspects.
 
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
+
+_Note: This is not an exhaustive list._
 
 ### Positioning & Layout Differences
 - KOTH timer offset when using `tf_use_match_hud 1`
