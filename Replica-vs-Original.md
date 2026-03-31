@@ -1,10 +1,6 @@
 This replica and Woolen's original unreleased HUD differ in some aspects:
 
-### Notes:
-- alternative main menu backgrounds are not the same as Woolen's
-- alternative backpack panel (right) - the Y of my item slots are 121px, while Woolen's are 132px - because of the screen real estate taken by the latest updates
-
-### Changes I don't want to make:
+### Differences:
 - stock, big gamemode orders (i.e. "Move your cart to destroy...")
 - offset koth timer positions when using tf_use_match_hud 1
 - a bit clipped killstreak counter, "?" button in backpack etc.
@@ -21,3 +17,11 @@ This replica and Woolen's original unreleased HUD differ in some aspects:
 - no quality outlines on some weapon skins in backpack and class loadout panels
 - inconsistent smaller border on the bottom in alternative backpack & class loadout panels (right)
 - darker engineer building not built background
+- alternative main menu backgrounds are not the same as Woolen's
+- alternative backpack panel (right) - the Y of my item slots are 121px, while Woolen's are 132px - because of the screen real estate taken by the latest updates
+- MVM enemy icons (1dfcca73d71ca647e7849612dc6567c42c309f19): not faithful to replica (extra info such as giant robot or not, crit or not, slight position changes)
+- chat
+- scoreboard: map name, game type name
+- #game timers: green game state labels etc.
+- no "no you cant have my hud" text from some versions
+- map checkboxes
