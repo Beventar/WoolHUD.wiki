@@ -19,6 +19,8 @@ _Note: This may not be an exhaustive list._
 ### Missing
 - `no you cant have my hud` text from some versions
 - Matchmaking sidepanel missing map checkboxes
+- Tooltips from some buttons in main menu
+- Moving Engineer buildings panel when dead
 
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
 
