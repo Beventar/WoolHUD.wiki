@@ -1,25 +1,42 @@
-This replica and Woolen's original unreleased HUD differ in some aspects:
+This replica and Woolen's original unreleased HUD differ in some aspects. Most differences come from updates, missing assets, or things that were never publicly shown.
 
-### Differences:
-- offset koth timer positions when using tf_use_match_hud 1
-- a bit clipped killstreak counter, "?" button in backpack etc.
-- clipped off pick up building/weapon icon in targetid
-- bulkier chat
-- probably a different mvm scoreboard
-- a bit lower health position in alternative disguise status panel
-- a bit clipped capnumplayers in alternative payload panel
-- bit different positions in alternative payload panel
-- bugged level label in main menu
-- different transparency of the red team name in scoreboard
-- clipped off endings of "y" etc. in alternative class loadout panels
-- a bit different backpack panel in newest version
-- no quality outlines on some weapon skins in backpack and class loadout panels
-- inconsistent smaller border on the bottom in alternative backpack & class loadout panels (right)
-- darker engineer building not built background
-- alternative main menu backgrounds are not the same as Woolen's
-- alternative backpack panel (right) - the Y of my item slots are 121px, while Woolen's are 132px - because of the screen real estate taken by the latest updates
-- MVM enemy icons (1dfcca73d71ca647e7849612dc6567c42c309f19): not faithful to replica (extra info such as giant robot or not, crit or not, slight position changes)
-- scoreboard: map name, game type name
-- #game timers: green game state labels etc.
-- no "no you cant have my hud" text from some versions
-- map checkboxes
+The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
+
+### Positioning & Layout Differences
+- KOTH timer offset when using `tf_use_match_hud 1`
+- Health slightly lower in the alternative disguise status panel (in some versions)
+- Minor position differences in the alternative payload panel
+- Slightly clipped `CapNumPlayers` in the alternative payload panel
+- Clipped TargetID pickup building/weapon icon
+- Slightly clipped killstreak counter
+- Slightly clipped backpack `?` button text
+- Clipped letters like "y" in alternative class loadout panels
+- Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
+- Properly aligned UberCharge underline (consistent with ammo underline)
+
+### Visual/Style Differences
+- Bulkier chat
+- Red team name in the scoreboard has different transparency
+- Darker Engineer building (not built) background
+- Alternative main menu backgrounds differ from Woolen’s versions
+- No quality outlines on some weapon skins in the backpack & class loadout
+- Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
+- Alternative game timers: green game state labels
+- Backpack panel differs slightly in newer versions
+- Bugged level label in the main menu
+
+### Functional Differences
+- No 2D player model
+- Scoreboard differences (map name, gamemode label, etc.)
+- MVM enemy icons (extra info like giant/crit status, slight position changes)
+
+### Missing
+- No `no you cant have my hud` text from some versions
+- Missing map checkboxes
+
+### Unknown
+These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
+
+- Item quickswitch
+- MVM scoreboard
+- Map intro movie UI
