@@ -4,7 +4,7 @@ The following elements are present in the original HUD but are missing, altered,
 
 _Note: This may not be an exhaustive list._
 
-### Fixes
+### Fixed
 - Slightly clipped `CapNumPlayers` in the alternative payload panel
 - Clipped TargetID pickup building/weapon icon
 - Slightly clipped killstreak counter
