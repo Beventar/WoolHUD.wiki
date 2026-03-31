@@ -2,7 +2,7 @@ This replica and Woolen's original unreleased HUD differ in some aspects.
 
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
 
-_Note: This is not an exhaustive list._
+_Note: This may not be an exhaustive list._
 
 ### Fixes
 - Slightly clipped `CapNumPlayers` in the alternative payload panel
