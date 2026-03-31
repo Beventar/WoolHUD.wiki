@@ -49,5 +49,5 @@ Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https:/
 
 - [Backpack & Class Loadout Panels (left)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-left)
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
-- Remove from `#enabled` [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
-- Remove from `#enabled` [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
+- Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
+- Disable [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
