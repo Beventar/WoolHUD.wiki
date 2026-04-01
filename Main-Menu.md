@@ -2,9 +2,9 @@
 
 > [!NOTE]
 > If you're using Linux you have to:
-> 1. Rename `chapterbackgrounds.txt` to `chapterbackgrounds_windows.txt`
-> 2. Rename `chapterbackgrounds_linux.txt` to `chapterbackgrounds.txt`
-> 3. Copy the contents of the `materials_linux` folder to your `custom/woolhud/materials`
+> 1. Rename `chapterbackgrounds.txt` to `chapterbackgrounds_windows.txt`.
+> 2. Rename `chapterbackgrounds_linux.txt` to `chapterbackgrounds.txt`.
+> 3. Copy the contents of the `materials_linux` folder to your [`custom/woolhud/materials`](https://github.com/Beventar/WoolHUD/tree/main/materials).
 
 With [#More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements):
 
