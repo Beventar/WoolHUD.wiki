@@ -1,5 +1,7 @@
 By default, the most used/iconic version of the HUD is used (around 2018-ish) (with some QOL #alternatives).
 
+Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc), [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
+
 With the various customizations you can achieve a different look.
 
 ## 2017-era
