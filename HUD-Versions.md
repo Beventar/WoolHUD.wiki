@@ -4,7 +4,7 @@ Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https:/
 
 With the various customizations you can achieve a different look.
 
-## 2017-era
+## 2017 version
 
 This is 1 possible look from 2017-ish. Some things may have changed between videos. Adjust to your liking.
 
@@ -26,24 +26,26 @@ Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https:/
 
 _* without custom materials_
 
-### 2015-era
+### 2015 version
 
 Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
 
-To the customizations from the 2017-era, add:
+To the customizations from the 2017 version, add:
 
 - [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)*
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
 - Disable TargetID & enable [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)**
-- Disable menu-names-v2-gamemenu.res & enable [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
+- Disable menu-names-v2-gamemenu.res & enable [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)***
 
 _* Change the color of game state labels from White to Green_
 
 _** If you want change the color of `TargetDataLabel` from White to Yellow_
 
+_*** Change `Advanced Options` label to `Adv. Options`_
+
 ## Latest version
 
-Last checked: 31.03.2026
+_Last checked: 31.03.2026_
 
 Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https://www.youtube.com/watch?v=a7fBaBIS9co)
 
