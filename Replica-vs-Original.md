@@ -15,6 +15,7 @@ _Note: This may not be an exhaustive list._
 ### Functional Differences
 - No 2D player model
 - MVM enemy icons (extra info like giant/crit status, slight position changes)
+- Main menu friends' status
 
 ### Missing
 - `no you cant have my hud` text from some versions
