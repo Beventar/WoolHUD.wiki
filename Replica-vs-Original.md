@@ -7,7 +7,7 @@ _Note: This may not be an exhaustive list._
 - Clipped TargetID pickup building/weapon icon
 - Slightly clipped killstreak counter
 - Slightly clipped backpack `?` button text
-- Clipped letters like "y" in alternative class loadout panels
+- Clipped letters like `y` in alternative class loadout panels
 - KOTH timer offset when using `tf_use_match_hud 1`
 - Bugged level label in the main menu
 - Bugged scoreboard map name, gamemode type labels
