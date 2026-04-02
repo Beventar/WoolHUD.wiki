@@ -39,6 +39,7 @@ The following elements are present in the original HUD but are missing, altered,
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Alternative game timers: green game state labels
 - Backpack panel differs slightly in newest version (in replica)
+- Default CTF
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
