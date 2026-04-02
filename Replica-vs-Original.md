@@ -4,14 +4,15 @@ _Note: This may not be an exhaustive list._
 
 ### Fixed
 - Slightly clipped `CapNumPlayers` in the alternative payload panel
-- Clipped TargetID pickup building/weapon icon
+- Clipped TargetID pickup building/weapon icon (also only left hand icon)
 - Slightly clipped killstreak counter
 - Slightly clipped backpack `?` button text
 - Clipped letters like `y` in alternative class loadout panels
 - KOTH timer offset when using `tf_use_match_hud 1`
 - Bugged level label in the main menu
-- Bugged scoreboard map name, gamemode type labels
-- Missing casual end-game team backgrounds
+- Bugged scoreboard map name, gamemode type labels (also made it uppercase)
+- Missing casual end-game team background
+- Dispenser icon 1px off-center
 
 ### Functional Differences
 - No 2D player model
