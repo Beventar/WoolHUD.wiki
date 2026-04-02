@@ -4,6 +4,10 @@ Welcome to the WoolHUD wiki!
 
 Please check the sidebar to the right for information about the HUD.
 
+### Get Started!
+
+[Screenshots](https://github.com/Beventar/WoolHUD/wiki/Screenshots) | [Installation](https://github.com/Beventar/WoolHUD/wiki/Installation) | [Customizations](https://github.com/Beventar/WoolHUD/wiki/Customizations) | [HUD Versions](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions) | [Replica vs Original](https://github.com/Beventar/WoolHUD/wiki/Replica-vs-Original)
+
 ## About
 
 WoolHUD is a highly accurate and complete replica of Woolen's TF2 HUD - a minimal, gameplay-focused HUD, with added customizations.
