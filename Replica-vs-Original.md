@@ -44,7 +44,7 @@ The following elements are present in the original HUD but are missing, altered,
 - No quality outlines on some weapon skins in the backpack & class loadout
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Alternative game timers: green game state labels
-- Default CTF
+- Different default CTF panel
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
