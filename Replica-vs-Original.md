@@ -11,6 +11,7 @@ _Note: This may not be an exhaustive list._
 - KOTH timer offset when using `tf_use_match_hud 1`
 - Bugged level label in the main menu
 - Bugged scoreboard map name, gamemode type labels
+- Missing casual end-game team backgrounds
 
 ### Functional Differences
 - No 2D player model
