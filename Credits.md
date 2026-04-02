@@ -1,4 +1,4 @@
-- **Used Elements:** Whisker, CriticalFlaw & raysfire, Antwan, Jakadak & n0kk, Griever
+- **Used Elements:** Whisker, CriticalFlaw & raysfire, Antwan, Jakadak & n0kk, Griever, Sevin
 - **Crosshairs & Icons:** Hypnotize
 - **Tools:** Revan's VS Code VDF Plugin, Cueki's HUD Normalizer
 - **References:** JarateKing, Revan, Hypnotize
