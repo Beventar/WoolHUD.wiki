@@ -39,7 +39,7 @@ To the customizations from the 2017 version, add:
 
 _* Change the color of game state labels from White to Green_
 
-_** If you want change the color of `TargetDataLabel` from White to Yellow_
+_** In some versions the color of `TargetDataLabel` is Yellow instead of White_
 
 _*** Change `Advanced Options` label to `Adv. Options`_
 
