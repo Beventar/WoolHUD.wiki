@@ -17,6 +17,13 @@ _Note: This may not be an exhaustive list._
 - MVM enemy icons (extra info like giant/crit status, slight position changes)
 - Main menu friends' status
 
+### Positioning Differences
+- Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
+- Properly aligned UberCharge underline (consistent with ammo underline)
+
+### Visual/Style Differences
+- Backpack panel differs slightly in newest version
+
 ### Missing
 - `no you cant have my hud` text from some versions
 - Matchmaking sidepanel missing map checkboxes
@@ -28,8 +35,6 @@ The following elements are present in the original HUD but are missing, altered,
 #### Positioning Differences
 - Health slightly lower in the alternative disguise status panel (in some versions)
 - Minor position differences in the alternative payload panel
-- Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space) (in replica)
-- Properly aligned UberCharge underline (consistent with ammo underline) (in replica)
 
 #### Visual/Style Differences
 - Bulkier chat
@@ -39,7 +44,6 @@ The following elements are present in the original HUD but are missing, altered,
 - No quality outlines on some weapon skins in the backpack & class loadout
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Alternative game timers: green game state labels
-- Backpack panel differs slightly in newest version (in replica)
 - Default CTF
 
 ### Unknown
