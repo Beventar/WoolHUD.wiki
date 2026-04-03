@@ -13,6 +13,7 @@ _Note: This may not be an exhaustive list._
 - Bugged scoreboard map name, gamemode type labels (also made it uppercase)
 - Missing casual end-game team background
 - Dispenser icon 1px off-center
+- No image & offset description in alternative inspect panel
 
 ### Functional Differences
 - No 2D player model
