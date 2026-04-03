@@ -46,7 +46,7 @@ _*** Change `Advanced Options` label to `Adv. Options`_
 
 ## Latest version
 
-_Last checked: 31.03.2026_
+_Last checked: 3.04.2026_
 
 Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https://www.youtube.com/watch?v=a7fBaBIS9co)
 
@@ -56,3 +56,4 @@ Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https:/
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 - Disable [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
+- Disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
