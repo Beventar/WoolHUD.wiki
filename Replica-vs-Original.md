@@ -19,7 +19,7 @@ _Note: This may not be an exhaustive list._
 ### Functional Differences
 - No 2D player model
 - MVM enemy icons (extra info like giant/crit status, slight position changes)
-- Main menu friends' status
+- Main menu friends' status (some versions)
 
 ### Positioning Differences
 - Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
@@ -38,7 +38,7 @@ _Note: This may not be an exhaustive list._
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
 
 #### Visual/Style Differences
-- Bulkier chat
+- Default bulkier chat
 - Transparency of red team name in the scoreboard (in some versions)
 - Darker Engineer building (not built) background
 - Alternative main menu backgrounds
