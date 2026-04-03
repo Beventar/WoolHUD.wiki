@@ -26,6 +26,8 @@ Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https:/
 
 _* without custom materials_
 
+_** Also probably disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and maybe [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) but I can't confirm and don't recommend it_
+
 ### 2015 version
 
 Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
