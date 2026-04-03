@@ -14,6 +14,7 @@ _Note: This may not be an exhaustive list._
 - Missing casual end-game team background
 - Dispenser icon 1px off-center
 - No image & offset description in alternative inspect panel
+- Disguise health slightly lower in the alternative disguise status panel and clipping out of background (in some versions)
 
 ### Functional Differences
 - No 2D player model
@@ -23,6 +24,7 @@ _Note: This may not be an exhaustive list._
 ### Positioning Differences
 - Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
 - Properly aligned UberCharge underline (consistent with ammo underline)
+- Minor position differences in the alternative payload panel
 
 ### Visual/Style Differences
 - Backpack panel differs slightly in newest version
@@ -35,13 +37,9 @@ _Note: This may not be an exhaustive list._
 
 The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
 
-#### Positioning Differences
-- Health slightly lower in the alternative disguise status panel (in some versions)
-- Minor position differences in the alternative payload panel
-
 #### Visual/Style Differences
 - Bulkier chat
-- Transparency of red team name in the scoreboard
+- Transparency of red team name in the scoreboard (in some versions)
 - Darker Engineer building (not built) background
 - Alternative main menu backgrounds
 - No quality outlines on some weapon skins in the backpack & class loadout
