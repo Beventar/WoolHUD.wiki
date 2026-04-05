@@ -40,7 +40,7 @@ To the customizations from the 2017 version, add:
 - Disable menu-names-v2-gamemenu.res & enable [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)***
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
-_* Change the color of game state labels from White to Green_
+_* Change the color of game state labels from White to Green `(Health color)`_
 
 _** In some older versions the color of `TargetDataLabel` is Yellow instead of White_
 
