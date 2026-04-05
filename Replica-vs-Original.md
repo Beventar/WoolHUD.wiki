@@ -55,3 +55,4 @@ These elements were never clearly shown in Woolen’s original HUD, so accuracy 
 - Map intro movie UI
 - Main menu rank switcher
 - Arena team selection
+- Loadout keyboard shortcuts in base hud
