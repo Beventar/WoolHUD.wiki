@@ -1,4 +1,4 @@
-_Note: In the screenshots I'm using the recommended customizations._
+_Note: Screenshots show the HUD with recommended customizations._
 
 <img alt="Main Menu" src="https://github.com/user-attachments/assets/6f367c6a-071d-41ba-aa18-c95d08ad504f" />
 <img alt="Server Browser" src="https://github.com/user-attachments/assets/fe25ac13-4834-473e-93f5-63751c413f12" />
