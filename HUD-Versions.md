@@ -36,6 +36,7 @@ To the customizations from the 2017 version, add:
 
 - [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)*
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
+- [Team Menu](https://github.com/Beventar/WoolHUD/wiki/Team-Menu)
 - Disable TargetID & enable [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)**
 - Disable menu-names-v2-gamemenu.res & enable [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)***
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
