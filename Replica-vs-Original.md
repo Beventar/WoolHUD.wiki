@@ -21,6 +21,7 @@ _Note: This may not be an exhaustive list._
 - No 2D player model
 - MVM enemy icons (extra info like giant/crit status, slight position changes)
 - Main menu friends' status (some versions)
+- `Playing to:` label in alternative CTF panel
 
 ### Positioning Differences
 - Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
