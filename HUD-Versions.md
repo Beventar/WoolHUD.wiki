@@ -26,7 +26,7 @@ Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https:/
 
 _* without custom materials_
 
-_** Also probably disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and maybe [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) but I can't confirm and don't recommend it. If you disable them, enable them in the 2015 version._
+_** Also probably disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and maybe [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) but I can't confirm and don't recommend it as the defaults are quite obnoxious._
 
 ### 2015 version
 
@@ -45,6 +45,8 @@ _* Change the color of game state labels from White to Green_
 _** In some versions the color of `TargetDataLabel` is Yellow instead of White_
 
 _*** Change `Advanced Options` label to `Adv. Options`_
+
+_**** If you disabled [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) in the 2017 version, then enable them here._
 
 ## Latest version
 
