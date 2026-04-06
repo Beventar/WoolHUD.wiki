@@ -43,7 +43,7 @@ To the customizations from the 2017 version, add:
 
 _* Change the color of game state labels from White to Green `(Health color)`_
 
-_** In some older versions the color of `TargetDataLabel` is Yellow instead of White_
+_** In some older versions the color of `TargetDataLabel` is Yellow instead of White. Also some older versions use the default TargetID._
 
 _*** Change `Advanced Options` label to `Adv. Options`_
 
