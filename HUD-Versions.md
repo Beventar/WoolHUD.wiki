@@ -1,63 +1,82 @@
-By default, the most used/iconic version of the HUD is used (around 2018-ish) (with some QOL #alternatives).
+By default, the HUD uses the most common/iconic layout (around 2018), with a few QOL tweaks.
 
 Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
 
-With the various customizations you can achieve a different look.
+These QOL tweaks include:
+- [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
+- [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
+- [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
-## 2017 version
+Disabling these tweaks is not recommended as the defaults are quite obnoxious (except for [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)).
 
-This is 1 possible look from 2017-ish. Some things may have changed between videos. Adjust to your liking.
+> **Note:** These versions are approximations ("2017-ish", "2015-ish", etc.).  
+> HUD elements changed gradually, so some features may overlap between versions.  
+> Use these as a baseline and adjust based on preference or reference footage.
+>
+> All these customizations are in [#alternatives](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
 
-Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https://www.youtube.com/watch?v=L55hqX2PeBg)
+## Shared Settings (2014-2017)
 
-### #alternatives
+These are used across most older versions:
 
 - [Backpack & Class Loadout Panels (right)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-right)
-- [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)*
+- [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)  
+  *(use without custom materials)*
 - [Inspect Panel](https://github.com/Beventar/WoolHUD/wiki/Inspect-Panel)
 - [Item Effect Meter Labels](https://github.com/Beventar/WoolHUD/wiki/Item-Effect-Meter-Labels)
 - [Main Menu](https://github.com/Beventar/WoolHUD/wiki/Main-Menu)
-- [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 - [Transparent Viewmodels](https://github.com/Beventar/WoolHUD/wiki/Transparent-Viewmodels)
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
-- [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
 - [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
 - [Source Scheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
 
-_* without custom materials_
+### 2017
 
-_** Also probably disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and maybe [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) but I can't confirm and don't recommend it as the defaults are quite obnoxious._
+Used throughout 2016 until late 2017.
 
-### 2015 version
+Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https://www.youtube.com/watch?v=L55hqX2PeBg)
+
+#### Additional customizations
+- [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)  
+  *(some earlier builds may still use `TargetID-oldest`)*
+- [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
+
+Probably disable:
+- [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
+- [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
+
+Disabling these tweaks is not recommended as the defaults are quite obnoxious.
+
+### 2015
+
+Used throughout 2015 and late 2014.
 
 Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
 
-To the customizations from the 2017 version, add:
-
-- [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)*
+#### Additional customizations
+- [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)  
+  *(change game state label color from White → Green `Health color`)*
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
 - [Team Menu](https://github.com/Beventar/WoolHUD/wiki/Team-Menu)
-- Disable TargetID & enable [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)**
-- Disable menu-names-v2-gamemenu.res & enable [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)***
+- [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)  
+  *(older versions may use Yellow `TargetDataLabel` instead of White)*
+- [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
+  *(rename `Advanced Options` → `Adv. Options`)*
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
-_* Change the color of game state labels from White to Green `(Health color)`_
+### Early 2014
 
-_** In some older versions the color of `TargetDataLabel` is Yellow instead of White. Also some older versions use the default TargetID._
+Example: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
 
-_*** Change `Advanced Options` label to `Adv. Options`_
+#### Based on 2015, with these changes:
+- Disable [Backpack & Class Loadout Panels (right)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-right)
+- Disable [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)
 
-_**** If you disabled [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) in the 2017 version, then enable them here._
+## Latest Version
 
-_***** Some older versions also use the default backpack & class loadout panels instead of the 2017 version._
-
-## Latest version
-
-_Last checked: 3.04.2026_
+_Last checked: 03.04.2026_
 
 Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https://www.youtube.com/watch?v=a7fBaBIS9co)
-
-### #alternatives
 
 - [Backpack & Class Loadout Panels (left)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-left)
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
