@@ -49,6 +49,8 @@ _*** Change `Advanced Options` label to `Adv. Options`_
 
 _**** If you disabled [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel) and [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications) in the 2017 version, then enable them here._
 
+_***** Some older versions also use the default backpack & class loadout panels instead of the 2017 version._
+
 ## Latest version
 
 _Last checked: 3.04.2026_
