@@ -49,7 +49,7 @@ Disabling these tweaks is not recommended as the defaults are quite obnoxious.
 
 ### 2015
 
-Used throughout 2015 and late 2014.
+Used throughout 2015 and 2nd half of 2014.
 
 Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
 
@@ -66,7 +66,7 @@ Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https:/
 
 ### Early 2014
 
-Example: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
+Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
 
 #### Based on 2015, with these changes:
 - Disable [Backpack & Class Loadout Panels (right)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-right)
