@@ -16,6 +16,7 @@ _Note: This may not be an exhaustive list._
 - No image & offset description in alternative inspect panel
 - Disguise health slightly lower in the alternative disguise status panel and clipping out of background (in some versions)
 - Slightly misaligned scoreboard panels
+- Misaligned MVM flag icon
 
 ### Functional Differences
 - No 2D player model
