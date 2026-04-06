@@ -9,7 +9,8 @@ These QOL tweaks include:
 
 Disabling these tweaks is not recommended as the defaults are quite obnoxious (except for [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)).
 
-> **Note:** These versions are approximations ("2017-ish", "2015-ish", etc.).  
+> [!NOTE]
+> These versions are approximations ("2017-ish", "2015-ish", etc.).  
 > HUD elements changed gradually, so some features may overlap between versions.  
 > Use these as a baseline and adjust based on preference or reference footage.
 >
