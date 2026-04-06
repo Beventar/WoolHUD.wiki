@@ -30,6 +30,7 @@ _Note: This may not be an exhaustive list._
 
 ### Visual/Style Differences
 - Backpack panel differs slightly in newest version
+- Themed map intro movie UI
 
 ### Missing
 - `no you cant have my hud` text from some versions
@@ -54,7 +55,6 @@ These elements were never clearly shown in Woolen’s original HUD, so accuracy 
 
 - Item quickswitch
 - MVM scoreboard
-- Map intro movie UI
 - Main menu rank switcher
 - Arena team selection
 - Loadout keyboard shortcuts in base hud
