@@ -17,6 +17,8 @@ _Note: This may not be an exhaustive list._
 - Disguise health slightly lower in the alternative disguise status panel and clipping out of background (in some versions)
 - Slightly misaligned scoreboard panels
 - Misaligned MVM flag icon
+- Inconsistent transparency of red team name in the scoreboard (in some versions)
+- No quality outlines on some weapon skins in the backpack & class loadout
 
 ### Functional Differences
 - No 2D player model
@@ -44,10 +46,8 @@ The following elements are present in the original HUD but are missing, altered,
 
 #### Visual/Style Differences
 - Default bulkier chat
-- Transparency of red team name in the scoreboard (in some versions)
 - Darker Engineer building (not built) background
 - Alternative main menu backgrounds
-- No quality outlines on some weapon skins in the backpack & class loadout
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Alternative game timers: green game state labels
 - Different default CTF panel
@@ -58,4 +58,4 @@ These elements were never clearly shown in Woolen’s original HUD, so accuracy 
 - Item quickswitch
 - Main menu rank switcher
 - Arena team selection
-- Loadout keyboard shortcuts in base hud
+- Backpack & loadout keyboard shortcuts in base hud
