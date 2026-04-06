@@ -19,6 +19,7 @@ _Note: This may not be an exhaustive list._
 - Misaligned MVM flag icon
 - Inconsistent transparency of red team name in the scoreboard (in some versions)
 - No quality outlines on some weapon skins in the backpack & class loadout
+- Fixed smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 
 ### Functional Differences
 - No 2D player model
@@ -36,21 +37,16 @@ _Note: This may not be an exhaustive list._
 - Themed map intro movie UI
 - Different MVM scoreboard
 - Different default CTF panel
+- Different alternative main menu backgrounds
 
 ### Missing
 - `no you cant have my hud` text from some versions
 - Matchmaking sidepanel missing map checkboxes
 - Tooltips from some buttons in main menu (in some versions)
 - Moving Engineer buildings panel when dead
-
-The following elements are present in the original HUD but are missing, altered, or not fully replicated here:
-
-#### Visual/Style Differences
+- Alternative game timers: green game state labels
 - Default bulkier chat
 - Darker Engineer building (not built) background
-- Alternative main menu backgrounds
-- Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
-- Alternative game timers: green game state labels
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
