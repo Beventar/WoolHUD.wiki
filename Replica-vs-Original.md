@@ -9,7 +9,7 @@ _Note: This may not be an exhaustive list._
 - Slightly clipped backpack `?` button text
 - Clipped letters like `y` in alternative class loadout panels
 - Misaligned KOTH timers
-- Bugged level label in the main menu
+- Bugged level label in the main menu (some versions)
 - Bugged scoreboard map name, gamemode type labels (also made it uppercase)
 - Missing casual end-game team background
 - Dispenser icon 1px off-center
@@ -35,6 +35,7 @@ _Note: This may not be an exhaustive list._
 - Backpack panel differs slightly in newest version
 - Themed map intro movie UI
 - Different MVM scoreboard
+- Different default CTF panel
 
 ### Missing
 - `no you cant have my hud` text from some versions
@@ -50,7 +51,6 @@ The following elements are present in the original HUD but are missing, altered,
 - Alternative main menu backgrounds
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Alternative game timers: green game state labels
-- Different default CTF panel
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
