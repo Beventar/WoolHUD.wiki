@@ -31,6 +31,7 @@ _Note: This may not be an exhaustive list._
 ### Visual/Style Differences
 - Backpack panel differs slightly in newest version
 - Themed map intro movie UI
+- Different MVM scoreboard
 
 ### Missing
 - `no you cant have my hud` text from some versions
@@ -54,7 +55,6 @@ The following elements are present in the original HUD but are missing, altered,
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
 
 - Item quickswitch
-- MVM scoreboard
 - Main menu rank switcher
 - Arena team selection
 - Loadout keyboard shortcuts in base hud
