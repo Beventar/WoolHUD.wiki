@@ -38,6 +38,7 @@ _Note: This may not be an exhaustive list._
 - Different MVM scoreboard
 - Different default CTF panel
 - Different alternative main menu backgrounds
+- Not default halloween spells UI
 
 ### Missing
 - `no you cant have my hud` text from some versions
