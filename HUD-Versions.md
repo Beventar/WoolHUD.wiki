@@ -42,6 +42,7 @@ Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https:/
   *(some earlier builds may still use `TargetID-oldest`)*
 - [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
   *(rename `Advanced Options` → `Adv. Options`)*
+- [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)
 
 Probably disable:
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
