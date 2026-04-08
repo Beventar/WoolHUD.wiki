@@ -1,6 +1,6 @@
 By default, the HUD uses the most common/iconic layout (around 2018), with a few QOL tweaks.
 
-Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
+> Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
 
 These QOL tweaks include:
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
@@ -35,7 +35,7 @@ These are used across most older versions:
 
 Used throughout 2016 until late 2017.
 
-Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https://www.youtube.com/watch?v=L55hqX2PeBg)
+> Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https://www.youtube.com/watch?v=L55hqX2PeBg)
 
 #### Additional customizations
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)  
@@ -54,7 +54,7 @@ Disabling these tweaks is not recommended as the defaults are quite obnoxious.
 
 Used throughout 2015 and 2nd half of 2014.
 
-Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
+> Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https://www.youtube.com/watch?v=UP4VGkXSJk8)
 
 #### Additional customizations
 - [Game Timers](https://github.com/Beventar/WoolHUD/wiki/Game-Timers)  
@@ -73,7 +73,7 @@ In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/Wo
 
 ### Early 2014
 
-Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
+> Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
 
 #### Based on 2015, with these changes:
 - Disable [Backpack & Class Loadout Panels (right)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-right)
@@ -83,7 +83,7 @@ Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https:/
 
 _Last checked: 03.04.2026_
 
-Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https://www.youtube.com/watch?v=a7fBaBIS9co)
+> Examples: [video](https://www.youtube.com/watch?v=_fjSnFDIuQ4) & [video](https://www.youtube.com/watch?v=a7fBaBIS9co)
 
 - [Backpack & Class Loadout Panels (left)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-left)
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
