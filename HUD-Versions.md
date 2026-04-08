@@ -44,9 +44,9 @@ Examples: [video](https://www.youtube.com/watch?v=FQfE8L5--LM) & [video](https:/
   *(rename `Advanced Options` → `Adv. Options`)*
 - [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)
 
-Probably disable:
-- [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
-- [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
+#### Unclear
+- Disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
+- Disable [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
 
 Disabling these tweaks is not recommended as the defaults are quite obnoxious.
 
