@@ -67,6 +67,10 @@ Examples: [video](https://www.youtube.com/watch?v=TPUh3ozXAy0) & [video](https:/
   *(rename `Advanced Options` → `Adv. Options`)*
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
+In [`item effect meter labels/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/item%20effect%20meter%20labels/huditemeffectmeter_spyknife.res), replace `fgcolor_override` → `disabledfgcolor2_override` and the value to `132 139 147 255`.
+
+In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/_basefiles/resource/ui/huditemeffectmeter_spyknife.res), replace the value of `bgcolor_override` in `ItemEffectMeter` to `0 0 0 175`.
+
 ### Early 2014
 
 Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
