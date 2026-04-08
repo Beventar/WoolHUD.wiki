@@ -1,4 +1,13 @@
-By default, the HUD uses the most common/iconic layout (around 2018), with a few QOL tweaks.
+> [!NOTE]
+> These versions are approximations ("2017-ish", "2015-ish", etc.).  
+> HUD elements changed gradually, so some features may overlap between versions.  
+> Use these as a baseline and adjust based on preference or reference footage.
+>
+> All these customizations are in [#alternatives](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
+
+## 2018 (Default)
+
+By default, the HUD uses the most common/iconic layout, with a few QOL tweaks.
 
 > Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
 
@@ -8,13 +17,6 @@ These QOL tweaks include:
 - [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
 Disabling these tweaks is not recommended as the defaults are quite obnoxious (except for [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)).
-
-> [!NOTE]
-> These versions are approximations ("2017-ish", "2015-ish", etc.).  
-> HUD elements changed gradually, so some features may overlap between versions.  
-> Use these as a baseline and adjust based on preference or reference footage.
->
-> All these customizations are in [#alternatives](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
 
 ## Shared Settings (2014-2017)
 
