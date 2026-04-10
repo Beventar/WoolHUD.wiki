@@ -1,9 +1,9 @@
 ## Overview
 Inside `_customizations` there are 2 folders:
 
-- `#alternatives` contain elements from older versions of Woolen's HUD, seen in his older videos.
+- `#alternatives` contains elements from older versions of Woolen's HUD, seen in his older videos.
 
-- `#customizations` contain various customizations that Woolen doesn't use, but may be helpful.
+- `#customizations` contains various customizations that Woolen doesn't use, but may be helpful.
 
 ## How to enable
 Both folders have an `#enabled` folder inside. Drag and drop any customization and alternative you want enabled to this folder.
