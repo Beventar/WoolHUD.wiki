@@ -75,7 +75,7 @@ In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/Wo
 
 ### Early 2014
 
-> Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=TPUh3ozXAy0)
+> Examples: [video](https://www.youtube.com/watch?v=2ftn8vXjVko) & [video](https://www.youtube.com/watch?v=4-N8-vS3WT4)
 
 #### Based on 2015, with these changes:
 - Disable [Backpack & Class Loadout Panels (right)](https://github.com/Beventar/WoolHUD/wiki/Backpack-&-Class-Loadout#backpack--class-loadout-panels-right)
