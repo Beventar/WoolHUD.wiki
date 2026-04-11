@@ -10,4 +10,4 @@ Default:
 
 After:
 
-<img alt="Objective Tip" src="https://github.com/user-attachments/assets/df06414d-06df-4012-a278-1b4c6dcb67e7" />
+<img alt="Autobalance Message" src="https://github.com/user-attachments/assets/df06414d-06df-4012-a278-1b4c6dcb67e7" />
