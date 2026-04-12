@@ -16,7 +16,7 @@ These QOL tweaks include:
 - [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
 - [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 
-Disabling these tweaks is not recommended as the defaults are quite obnoxious (except for [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)).
+Disabling the first 2 tweaks is not recommended as the defaults are quite obnoxious.
 
 ## Shared Settings (2014-2017)
 
