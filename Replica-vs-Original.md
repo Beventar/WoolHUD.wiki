@@ -48,7 +48,6 @@ _Note: This may not be an exhaustive list._
 - Moving Engineer buildings panel when dead
 - Alternative game timers: green game state labels
 - Default bulkier chat
-- Darker Engineer building (not built) background
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
