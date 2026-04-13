@@ -39,6 +39,7 @@ _Note: This may not be an exhaustive list._
 - Different default CTF panel
 - Different alternative main menu backgrounds
 - Not default halloween spells UI
+- Casual map vote pop-up percentage font not smaller & bold
 
 ### Missing
 - `no you cant have my hud` text from some versions
