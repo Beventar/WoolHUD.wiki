@@ -52,7 +52,7 @@ _Note: This may not be an exhaustive list._
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
 
-- Item quickswitch
+- Item quick switch panel
 - Main menu rank switcher
 - Arena team selection
 - Backpack & loadout keyboard shortcuts in base hud
