@@ -20,6 +20,7 @@ _Note: This may not be an exhaustive list._
 - Inconsistent transparency of red team name in the scoreboard (in some versions)
 - No quality outlines on some weapon skins in the backpack & class loadout
 - Fixed smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
+- Matchmaking sidepanel missing map checkboxes
 
 ### Functional Differences
 - No 2D player model
@@ -43,7 +44,6 @@ _Note: This may not be an exhaustive list._
 
 ### Missing
 - `no you cant have my hud` text from some versions
-- Matchmaking sidepanel missing map checkboxes
 - Tooltips from some buttons in main menu (in some versions)
 - Moving Engineer buildings panel when dead
 - Alternative game timers: green game state labels
