@@ -42,12 +42,12 @@ _Note: This may not be an exhaustive list._
 - Not default halloween spells UI
 - Casual map vote pop-up percentage font not smaller & bold
 - Chat not bulky
+- Alternative game timers: game state labels not green (by default)
 
 ### Missing
 - `no you cant have my hud` text from some versions
 - Tooltips from some buttons in main menu (in some versions)
 - Moving Engineer buildings panel when dead
-- Alternative game timers: green game state labels
 
 ### Unknown
 These elements were never clearly shown in Woolen’s original HUD, so accuracy could not be verified:
