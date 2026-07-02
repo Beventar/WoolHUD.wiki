@@ -43,6 +43,7 @@ _Note: This may not be an exhaustive list._
 - Casual map vote pop-up percentage font not smaller & bold
 - Chat not bulky
 - Alternative game timers: game state labels not green (by default)
+- OCRA font in contracker
 
 ### Missing
 - `no you cant have my hud` text from some versions
