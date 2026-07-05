@@ -13,10 +13,10 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > <details>
 > <summary>Where copying the <code>materials</code> folder is mandatory</summary>
 >
-> ### #alternatives
+> #### #alternatives
 > - [Main Menu](https://github.com/Beventar/WoolHUD/wiki/Main-Menu)
 >
-> ### #customizations
+> #### #customizations
 > - [More Themed Elements](https://github.com/Beventar/WoolHUD/wiki/More-Themed-Elements)
 > - [Cleaner Buildings Panels](https://github.com/Beventar/WoolHUD/wiki/Cleaner-Buildings-Panels)
 > - buildings panel v2
@@ -25,7 +25,7 @@ Both folders have an `#enabled` folder inside. Drag and drop any customization a
 > <details>
 > <summary>Where copying the <code>materials</code> folder is optional</summary>
 >
-> ### #alternatives
+> #### #alternatives
 > - [Control Point](https://github.com/Beventar/WoolHUD/wiki/Control-Point)
 > </details>
 
