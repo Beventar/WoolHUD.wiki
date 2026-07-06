@@ -37,7 +37,7 @@ _Note: This may not be an exhaustive list._
 - Backpack panel differs slightly in newest version
 - Themed map intro movie UI
 - Different MVM scoreboard
-- Different default CTF panel
+- Different default CTF panel flag icons
 - Different alternative main menu backgrounds
 - Not default halloween spells UI
 - Casual map vote pop-up percentage font not smaller & bold
