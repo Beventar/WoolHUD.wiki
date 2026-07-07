@@ -3,7 +3,7 @@
 > HUD elements changed gradually, so some features may overlap between versions.  
 > Use these as a baseline and adjust based on preference or reference footage.
 >
-> All these customizations are in [#alternatives](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
+> All these customizations are in [`#alternatives`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/%23alternatives).
 
 ## 2018 (Default)
 
