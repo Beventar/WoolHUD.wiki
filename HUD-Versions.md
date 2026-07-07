@@ -68,10 +68,8 @@ Used throughout 2015 and 2nd half of 2014.
 - [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
   *(rename `Advanced Options` → `Adv. Options`)*
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
-
-In [`item effect meter labels/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/item%20effect%20meter%20labels/huditemeffectmeter_spyknife.res), replace `"fgcolor_override" "GrayBGDark"` → `"disabledfgcolor2_override" "132 139 147 255"`.
-
-In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/_basefiles/resource/ui/huditemeffectmeter_spyknife.res), in `ItemEffectMeter` replace `"bgcolor_override" "93 106 138 175"` → `"bgcolor_override" "0 0 0 175"`.
+- In [`item effect meter labels/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/item%20effect%20meter%20labels/huditemeffectmeter_spyknife.res), replace `"fgcolor_override" "GrayBGDark"` → `"disabledfgcolor2_override" "132 139 147 255"`.
+- In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/_basefiles/resource/ui/huditemeffectmeter_spyknife.res), in `ItemEffectMeter` replace `"bgcolor_override" "93 106 138 175"` → `"bgcolor_override" "0 0 0 175"`.
 
 ### Early 2014
 
