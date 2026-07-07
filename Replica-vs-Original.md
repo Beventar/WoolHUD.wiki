@@ -19,7 +19,7 @@ _Note: This may not be an exhaustive list._
 - Misaligned MVM flag icon
 - Inconsistent transparency of red team name in the scoreboard (in some versions)
 - No quality outlines on some weapon skins in the backpack & class loadout
-- Fixed smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
+- Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Matchmaking sidepanel missing map checkboxes
 
 ### Functional Differences
