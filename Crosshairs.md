@@ -1,6 +1,6 @@
 ## Crosshair
 
-1. Open [`WoolHUD/resource/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/resource/crosshairs/crosshair.res).
+1. Open [`WoolHUD/_customizations/crosshairs/crosshair.res`](https://github.com/Beventar/WoolHUD/tree/main/_customizations/crosshairs/crosshair.res).
 
 - To enable the custom crosshair change the `visible` value from `0` to `1`.
 
@@ -22,7 +22,7 @@ If your crosshair isn't aligned properly change the `xpos` and `ypos` values.
 
 ## Hitmarker
 
-1. Open [`WoolHUD/resource/crosshairs/crosshair_animation.txt`](https://github.com/Beventar/WoolHUD/blob/main/resource/crosshairs/crosshair_animation.txt).
+1. Open [`WoolHUD/_customizations/crosshairs/crosshair_animation.txt`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/crosshairs/crosshair_animation.txt).
 2. Uncomment the lines inside `event DamagedPlayer`.
 
 _Note: Make sure the `FgColor` in the 2nd line is the same as your crosshair color in `crosshair.res`._
