@@ -11,7 +11,7 @@ By default, the HUD uses the most common/iconic layout, with a few QOL tweaks.
 
 > Examples: [video](https://www.youtube.com/watch?v=fwOzxCdZiOc) & [video](https://www.youtube.com/watch?v=wsQZDVjTKmY)
 
-These QOL tweaks include:
+#### These QOL tweaks include:
 - [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
 - [Gamemode, Autobalance etc. Notifications](https://github.com/Beventar/WoolHUD/wiki/Gamemode,-autobalance-etc.-notifications)
 - [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
