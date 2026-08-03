@@ -32,6 +32,7 @@ These are used across most older versions:
 - [Disguise Status Panel](https://github.com/Beventar/WoolHUD/wiki/Disguise-Status-Panel)
 - [Payload Panel](https://github.com/Beventar/WoolHUD/wiki/Payload-Panel)
 - [Source Scheme](https://github.com/Beventar/WoolHUD/wiki/SourceScheme)
+- [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)
 
 ### 2017
 
@@ -44,7 +45,6 @@ Used throughout 2016 until late 2017.
   *(some earlier builds may still use `TargetID-oldest`)*
 - [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
   *(rename `Advanced Options` → `Adv. Options`)*
-- [Payload Race Panel](https://github.com/Beventar/WoolHUD/wiki/%23alternative-PLR)
 
 #### Unclear
 - Disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
