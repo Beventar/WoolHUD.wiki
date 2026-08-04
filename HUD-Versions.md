@@ -63,7 +63,7 @@ Used throughout 2015 and 2nd half of 2014.
 - [lower-spectator-targetid-hudlayout.res](https://github.com/Beventar/WoolHUD/wiki/Lower-Spectator-TargetID)
 - [Team Menu](https://github.com/Beventar/WoolHUD/wiki/Team-Menu)
 - [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)  
-  *(older versions may use Yellow `TargetDataLabel` instead of White)*
+  *(Older versions may use: in [`targetid.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/targetid-oldest/targetid.res), in `TargetDataLabel` replace `"fgcolor" "White"` → `"fgcolor" "255 255 0 255"`)*
 - [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
   *(rename `Advanced Options` → `Adv. Options`)*
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
