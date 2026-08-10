@@ -42,8 +42,7 @@ Used throughout 2016 until late 2017.
 
 #### Additional customizations
 - [TargetID](https://github.com/Beventar/WoolHUD/wiki/TargetID)
-- [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
-  *(rename `Advanced Options` → `Adv. Options`)*
+- [menu-names-v2-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
 
 #### Unclear
 - Disable [CTF Panel](https://github.com/Beventar/WoolHUD/wiki/CTF-Panel)
@@ -64,8 +63,7 @@ Used throughout 2015 and 2nd half of 2014.
 - [Team Menu](https://github.com/Beventar/WoolHUD/wiki/Team-Menu)
 - [TargetID-oldest](https://github.com/Beventar/WoolHUD/wiki/TargetID)  
   *(Older versions may use: in [`targetid.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/targetid-oldest/targetid.res), in `TargetDataLabel` replace `"fgcolor" "White"` → `"fgcolor" "255 255 0 255"`)*
-- [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)  
-  *(rename `Advanced Options` → `Adv. Options`)*
+- [menu-normal-names-gamemenu.res](https://github.com/Beventar/WoolHUD/wiki/Main-Menu-Labels)
 - Disable [critical-dmg-numbers-huddamageaccount.res](https://github.com/Beventar/WoolHUD/wiki/Critical-Damage-Numbers)
 - In [`item effect meter labels/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/%23alternatives/item%20effect%20meter%20labels/huditemeffectmeter_spyknife.res), replace `"fgcolor_override" "GrayBGDark"` → `"disabledfgcolor2_override" "132 139 147 255"`
 - In [`_basefiles/huditemeffectmeter_spyknife.res`](https://github.com/Beventar/WoolHUD/blob/main/_customizations/_basefiles/resource/ui/huditemeffectmeter_spyknife.res), in `ItemEffectMeter` replace `"bgcolor_override" "93 106 138 175"` → `"bgcolor_override" "0 0 0 175"`
