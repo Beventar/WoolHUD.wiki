@@ -21,6 +21,7 @@ _Note: This may not be an exhaustive list._
 - No quality outlines on some weapon skins in the backpack & class loadout
 - Smaller/inconsistent bottom border in alternative backpack & loadout panels (right)
 - Matchmaking sidepanel missing map checkboxes
+- Properly aligned UberCharge underline (consistent with ammo underline)
 
 ### Functional Differences
 - No 2D player model
@@ -30,7 +31,6 @@ _Note: This may not be an exhaustive list._
 
 ### Positioning Differences
 - Alternative backpack panel (right) uses 121px item slot height instead of 132px (due to newer updates taking up space)
-- Properly aligned UberCharge underline (consistent with ammo underline)
 - Minor position differences in the alternative payload panel
 
 ### Visual/Style Differences
@@ -39,11 +39,11 @@ _Note: This may not be an exhaustive list._
 - Different MVM scoreboard
 - Different default CTF panel flag icons
 - Different alternative main menu backgrounds
-- Not default halloween spells UI
+- Themed halloween spells UI
 - Casual map vote pop-up percentage font not smaller & bold
 - Chat not bulky
 - Alternative game timers: game state labels not green (by default)
-- OCRA font in contracker
+- OCR-A font in contracker
 - `Advanced Options` instead of `Adv. Options` menu name in [2015](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions#2015) and [2017](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions#2017) versions
 
 ### Missing
