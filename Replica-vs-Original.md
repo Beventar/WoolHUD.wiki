@@ -45,7 +45,7 @@ _Note: This may not be an exhaustive list._
 - Alternative game timers: game state labels not green (by default)
 - OCR-A font in contracker
 - `Advanced Options` instead of `Adv. Options` menu name in [2015](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions#2015) and [2017](https://github.com/Beventar/WoolHUD/wiki/HUD-Versions#2017) versions
-- Upper-case map names in scoreboard & map loading screen
+- Uppercase map names in scoreboard & map loading screen
 
 ### Missing
 - `no you cant have my hud` text from some versions
